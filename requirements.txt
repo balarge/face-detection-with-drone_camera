@@ -1,0 +1,13 @@
+# Python 3.9 - 3.11 (3.10 önerilir)
+
+# Yüz tespiti / tanıma
+insightface>=0.7.3
+onnxruntime-gpu>=1.16.0        # GPU yoksa: onnxruntime>=1.16.0
+numpy>=1.24,<2.0
+
+# Görüntü işleme
+opencv-python>=4.8.0,<4.12.0  # 4.12+ numpy>=2 ister
+Pillow>=10.0.0
+
+# Ses
+playsound==1.2.2               # Linux'ta GStreamer gerekir; alternatif: playsound3
